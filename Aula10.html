@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 10</title>
+</head>
+<body>
+    <input type="number" id="Valor1"><br><br>
+    <input type="number" id="Valor2"><br><br>
+    <button id="botaoSubtracao">Subtrair</button><br><br>
+    <button id="botaoMulti">Multiplicar</button><br><br>
+    <button id="botaoDiv">Dividir</button><br><br>
+    <p id="resultado"></p>
+    <script>
+        document.querySelector("#botaoSubtracao").addEventListener("click",function(e){
+            let valor1 = parseInt(document.getElementById("Valor1").value)
+            let valor2 = parseInt(document.getElementById("Valor2").value)
+
+            document.getElementById("resultado").textContent = valor1 - valor2
+        })
+        document.querySelector("#botaoMulti").addEventListener("click",function(e){
+            let valor1 = parseInt(document.getElementById("Valor1").value)
+            let valor2 = parseInt(document.getElementById("Valor2").value)
+
+            document.getElementById("resultado").textContent = valor1 * valor2
+        })
+        document.querySelector("#botaoDiv").addEventListener("click",function(e){
+            let valor1 = parseInt(document.getElementById("Valor1").value)
+            let valor2 = parseInt(document.getElementById("Valor2").value)
+
+            document.getElementById("resultado").textContent = valor1 / valor2
+        })
+    </script>
+</body>
+</html>

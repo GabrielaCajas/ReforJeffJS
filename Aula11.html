@@ -1,0 +1,43 @@
+<!--
+1.Explique a diferença entre escopo de função e de bloco.
+
+R: Escopo de função se refere a os casos onde espaço que a váriavel 
+pode ser usada é de uma função, já escopo de bloco se refere as váriaveis 
+que podem ser utilizadas dentro estruturas como while e for.
+
+2. Analise o código a seguir e diga o que será impresso: 
+var x = 1; 
+function teste() { 
+console.log(x); 
+ var x = 2; 
+ console.log(x); 
+ } 
+ teste(); 
+
+R: O resultado impresso será x= 2.
+
+3. Reescreva o seguinte código com let para evitar problemas de hoisting: 
+function exemplo() { 
+if (true) { 
+    var nome = "Ana"; 
+    } 
+ console.log(nome); 
+ } 
+
+R: function exemplo() { 
+if (true) { 
+    let nome = "Ana"; 
+    } 
+ console.log(nome); 
+ } 
+
+4. Desafio: explique por que o código abaixo imprime 3, 3, 3 e como corrigir: 
+for (var i = 0; i < 3; i++) {
+ setTimeout(() => console.log(i), 100); 
+ } 
+
+R: Como a váriavel é do tipo var e termina com o valor 3, ao rodar o setTimeout 
+em 100 ms o programa só é capaz de interpretar o valor 3 e por isso o repete três 
+vezes. Para resolver este problema basta editar o tipo da váriavel de var para let.  
+-->
+ 

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Eventos no Navegador e Interatividade </title>
+    <style>
+        .BordaImagem{
+            border: 10px solid aquamarine;
+            border-radius: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="paragrafo" style="font-family: monospace;">Não aguento mais, sério</p>
+    <button id="botao" style=" background-color: darkgreen; color: rgb(238, 227, 214); border-color: darkgreen;">Alterar Paragrafo</button><br><br>
+    <input id="AddTexto">
+    <p id="textoInput"></p><br>
+    <img id ="imagem" src ="https://media.tenor.com/hs8r625hRmkAAAAM/spongebob.gif">
+    <script>
+        //Alterando texto do paragrafo 
+        document.querySelector("#botao").addEventListener("click",function(){
+            document.getElementById("paragrafo").textContent = "HAHAHHAHAHHAHAHAHAHAHAHAHHHAHHHAHAHAH"
+        })
+
+        //Capiture o texto digitado no input e mostre em tempo real abaixo dele
+        document.querySelector("#AddTexto").addEventListener("input",function(e){
+            document.getElementById("textoInput").textContent= e.target.value; 
+        })
+
+        //Alterando a borda ao passar o mouse sobre uma imagem 
+        document.querySelector("#imagem").addEventListener("mouseover",function(){
+            document.getElementById("imagem").classList.add("BordaImagem");
+        })
+        //Voltando a imagem original
+        document.querySelector("#imagem").addEventListener("mouseout",function(){
+            document.getElementById("imagem").classList.remove("BordaImagem");
+        })
+    </script>
+</body>
+</html>
